@@ -8,3 +8,19 @@ sampling is about:
 
 dividing to N-1 instead N? 
  - sample ν is always smaller than the population ν. So to compensate the gap, divide N-1
+
+```
+ sampling in two main areas  
+ 
+ population    | data gathering
+ ML            | train-test split
+```
+
+```
+sampling techniques
+
+   random      |  
+   convenient  | easy picks    
+   clustering  | then, random picks   
+   strata      | then, random picks 
+```
