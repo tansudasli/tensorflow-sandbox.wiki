@@ -21,6 +21,6 @@ sampling techniques
 
    random      |  
    convenient  | easy picks    
-   clustering  | then, random picks   
-   strata      | then, random picks 
+   clustering  | then, random picks | grouping and selecting only from some clusters !
+   strata      | then, random picks | grouping and selecting from all stratum !
 ```
