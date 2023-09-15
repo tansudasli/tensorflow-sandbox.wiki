@@ -6,10 +6,10 @@ there are 3 critical distinction for this concepts
 
 
 So, with test data, there is no fitting at transformer step! no new calculation! (better handling the overfitting!)
-    - if, pipeline.fit(X_train,...) used, 
-       - @preprocessing step, fit & transform applied,
-       - @estimator step, only fit applied!
-    - In pipeline.predict(X_test,...), transform and predict steps are applied
+- if, pipeline.fit(X_train,...) used, 
+  - @preprocessing step, fit & transform applied,
+  - @estimator step, only fit applied!
+- In pipeline.predict(X_test,...), transform and predict steps are applied
 
 ```
                                 transformer  --------------------  model
