@@ -2,6 +2,7 @@ generally;
 - more data, 
 - cross-validation, and
 - reducing variables (future selection & extraction) improves over-fitting
+- early stop for dl, neural networks
 
 
 ```
