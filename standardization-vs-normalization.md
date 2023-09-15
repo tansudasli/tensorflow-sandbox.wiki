@@ -1,4 +1,7 @@
-standardization does not change the distribution!
+Both are _feature scaling_ concepts.
+
+- all of them are _preprocessing_ steps
+- standardization does not change the distribution!
 
 ```
                                    scaling     
@@ -9,6 +12,6 @@ standardization does not change the distribution!
     linear, logistic r., svm  |  Standardization 
 ```
 
-Standardization types
+Standardization types.
 - standard_scaler (μ=0, σ=1)
 - minmax_scaler (min=0, max=1)
