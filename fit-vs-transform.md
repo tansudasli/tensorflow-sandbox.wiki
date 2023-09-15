@@ -1,7 +1,7 @@
 there are 3 critical distinction for this concepts
 
 1. transformer (preprocessing) vs estimator (model) phase
-2. pipeline vs normal usage
+2. pipeline (fit, predict) vs normal usage (fit, transform and fit_transform)
 3. train vs test data
 
 
@@ -19,3 +19,5 @@ So, with test data, there is no fitting at transformer step! no new calculation!
   test (predict phase)   |     transform                   |    predict
   
 ```
+
+go w/ pipelines !
