@@ -12,6 +12,6 @@ Both are _feature scaling_ concepts.
     linear, logistic r., svm  |  Standardization 
 ```
 
-Standardization types.
+Standardization types:
 - standard_scaler (μ=0, σ=1)
 - minmax_scaler (min=0, max=1)
