@@ -1,8 +1,10 @@
 Both are _feature scaling_ concepts.
 
-- all of them are _preprocessing_ steps
-- standardization does not change the distribution!
-- normalization is two-types. L1 and L2
+- Both are _preprocessing_ steps
+- **standardization** does not change the distribution!
+  - standard scaler (μ=0, σ=1), axis based
+  - min max scaler (min=0, max=1), column based
+- **normalization** is two-types. L1 and L2
   - L1 : least absolute deviations, sum of absolute rows = 1
   - L2 : least squares (root), sum of squares rows = 1
 
@@ -16,5 +18,5 @@ Both are _feature scaling_ concepts.
 ```
 
 Standardization types:
-- standard_scaler (μ=0, σ=1)
-- minmax_scaler (min=0, max=1)
+- standard_scaler 
+- minmax_scaler 
