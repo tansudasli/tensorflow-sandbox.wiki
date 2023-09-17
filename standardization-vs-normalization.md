@@ -2,6 +2,9 @@ Both are _feature scaling_ concepts.
 
 - all of them are _preprocessing_ steps
 - standardization does not change the distribution!
+- normalization is two-types. L1 and L2
+  - L1 : least absolute deviations, sum of absolute rows = 1
+  - L2 : least squares (root), sum of squares rows = 1
 
 ```
                                    scaling     
