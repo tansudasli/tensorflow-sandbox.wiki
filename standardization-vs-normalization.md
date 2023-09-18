@@ -17,7 +17,3 @@ Both are _feature scaling_ and _preprocessing_ steps.
          neural networks, dl  |  Normalization   | cause model expects normalized values!
     linear, logistic r., svm  |  Standardization 
 ```
-
-Standardization types:
-- standard_scaler 
-- minmax_scaler 
