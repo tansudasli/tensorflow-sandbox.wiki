@@ -13,7 +13,7 @@ general structure of an ML pipeline
 - handling           | missing, wrong, null, duplicates
 - feature scaling    | standardization vs normalization
 - feature selection  |
-- feature extraction | dimension reduction      | PCA, SVD
+- feature extraction | dimension reduction 
 - encoding           | dummy categorical fields
 - discretization     | binning continuous fields
 ```
