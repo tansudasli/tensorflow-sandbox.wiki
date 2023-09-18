@@ -5,7 +5,7 @@ general ML steps
 - EDA 
 ```
 - understanding data
-- outliers           | IRQ, anomaly detection)
+- outliers           | IQR, anomaly detection
 - relations          | statistical tests
 ```
 - Preprocessing 
@@ -13,7 +13,7 @@ general ML steps
 - handling missing, wrong, null, duplicates
 - feature scaling    | standardization vs normalization
 - feature selection  |
-- feature extraction | PCA, SVD
+- feature extraction | dimension reduction      | PCA, SVD
 - encoding           | dummy categorical fields
 - discretization     | binning continuous fields
 ```
