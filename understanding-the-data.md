@@ -5,7 +5,7 @@ understanding the data which means simply about
 
 ***
 
-- relations        -> statistical tests
+- relations [statistical tests](https://github.com/tansudasli/tensorflow-sandbox/wiki/statistical-tests)
 
 ```
                         categorical         |  continuous
