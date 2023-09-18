@@ -3,6 +3,8 @@ understanding the data which means simply about
 2. outliers,
 3. relations,
 
+***
+
 - relations        -> statistical tests
 
 ```
