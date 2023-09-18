@@ -21,8 +21,8 @@ general ML steps
 - Model
 ```
 - Regression         | supervised   | predict continuous features
-- Classification     | supervised   | predict unlabeled data 
-- Clustering         | unsupervised | discover groups, density estimation (distribution of data), dimension reduction
+- Classification     | supervised   | predict categorized features 
+- Clustering         | unsupervised | discover groups, density estimation, dimension reduction
 ```
 
 
