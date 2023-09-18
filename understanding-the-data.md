@@ -1,21 +1,16 @@
-understanding the data which means simply about
-1. null, missing, duplicates, wrong values, and types (numeric & categorical),
-2. outliers,
-3. relations,
+understanding the data is about
+> 1. null, missing, duplicates, wrong values, and types (numeric & categorical),
+> 2. outliers,
+> 3. relations,
 
-***
 
 - relations [statistical tests](https://github.com/tansudasli/tensorflow-sandbox/wiki/statistical-tests)
-
 ```
                         categorical         |  continuous
          categorical    chi-square          |  T-test or ANOVA
          continuous     logistic-regression |  correlation
 ```
-
 - bias vs variance -> in data (histogram, `skewness = Δ(median, mean)`)
-                      in model (under-fit, over-fit)
-
 - outliers         -> skewness = `Δ(median, mean)`
                       `(μ ± 3 * σ)`, if normally distributed
                       histogram
