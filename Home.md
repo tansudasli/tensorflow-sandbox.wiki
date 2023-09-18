@@ -18,11 +18,18 @@ general structure of an ML pipeline
 - discretization     | binning continuous fields
 ```
 - Train-Test split [sampling](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
-- Model
+- Model 
+> fit -> predict -> hyper-tuning
 ```
 - Regression         | supervised   | predict continuous features
 - Classification     | supervised   | predict categorized features 
 - Clustering         | unsupervised | discover groups, density estimation, dimension reduction
+```
+- Evaluation metrics
+```
+- Regression         | Cost function, R², cosine similarity
+- Classification     | Confusion matrix( accuracy, f1-score, ROC), cost of misclassification matrix, accuracy weight matrix
+- Clustering         | 
 ```
 
 
