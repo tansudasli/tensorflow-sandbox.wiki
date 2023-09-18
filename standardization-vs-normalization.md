@@ -4,9 +4,8 @@ Both are _feature scaling_ and _preprocessing_ steps.
   - standard scaler (μ=0, σ=1), axis based
   - min max scaler (min=0, max=1), column based
 - **normalization** changes the distribution, and has two-types. L1 and L2
-  - row-based, sum of squares rows = 1
-  - L1 : least absolute deviations, sum of absolute rows = 1
-  - L2 : least squares (root), sum of squares rows = 1
+  - L1 : least absolute deviations, sum of absolute rows = 1, row based
+  - L2 : least squares (root), sum of squares rows = 1, row based
 
 ```
                                    scaling     
