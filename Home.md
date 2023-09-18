@@ -17,7 +17,7 @@ general structure of an ML pipeline
 - encoding           | dummy categorical fields
 - discretization     | binning continuous fields
 ```
-- Sampling [train-test split](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
+- Train-Test split [sampling](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
 - Model
 ```
 - Regression         | supervised   | predict continuous features
