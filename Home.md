@@ -2,9 +2,9 @@ general structure of an ML pipeline
 
 
 - Gathering data [sampling](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
-- EDA 
+- EDA is about understanding
 ```
-- understanding data
+- data
 - outliers           | IQR, anomaly detection
 - relations          | statistical tests
 ```
