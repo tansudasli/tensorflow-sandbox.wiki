@@ -1,23 +1,15 @@
+general ML steps
 
-
-|                        | **Steps**                                                    |                                                                                                                                                                     |
-|------------------------|--------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------| 
-| **EDA**                | understanding data <br/>missing, wrong, null, duplicates ... |                                                                                                                                                                     | 
-|                        | outliers                                                     | IRQ <br/> anomaly detection                                                                                                                                         |
-|                        | relations                                                    | statistical tests <br/> (K², t-test or anova, correlation)                                                                                                          | 
-| **Preprocessing**      | Feature Scaling                                              | Normalization <br/> Standardization                                                                                                                                 |
-|                        | Feature Selection                                            |                                                                                                                                                                     |
-|                        | Feature Extraction                                           | PCA, SVD                                                                                                                                                            |
-|                        | Encoding - dummy categorical f.                              |                                                                                                                                                                     | 
-|                        | Discretization - binning continuous f.                       |                                                                                                                                                                     |
-| **Sampling** - Split   |                                                              |                                                                                                                                                                     |
-| **Model**              | Regression                                                   |                                                                                                                                                                     |     
-|                        | Classification                                               |                                                                                                                                                                     |    
-|                        | Clustering                                                   |                                                                                                                                                                     |     
-| _prediction_           |                                                              |                                                                                                                                                                     |
-| _hyper-tuning_         |                                                              |                                                                                                                                                                     |
-| **Evaluation Metrics** | Regression                                                   | Loss f., <br/>R², <br/>cosine similarity                                                                                                                            |
-|                        | Classification                                               | Confusion Matrix <br/>&nbsp; - accuracy, precision, recall, f1-score, ROC curve <br/>&nbsp; - cost-of-misclassification-matrix <br/>&nbsp; - accuracy-weight-matrix | 
-|                        |                                                              | Cross Entropy                                                                                                                                                       |
-|                        | Clustering                                                   | tendency <br/>#k <br/> quality <br/>&nbsp; - V-measure, <br/>&nbsp; - Silhouette Score                                                                              |
-|                        |                                                              | purpose <br/>&nbsp; - for another model (check the improvement) <br/>&nbsp; - for itself (ground truth labeling)                                                    |
+- Gathering data [sampling](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
+- EDA 
+  - understanding data
+  - outliers (IRQ, anomaly detection)
+  - relations [statistical tests](https://github.com/tansudasli/tensorflow-sandbox/wiki/statistical-tests)
+- Preprocessing 
+  - handling missing, wrong, null, duplicates
+  - feature scaling [standardization vs normalization](https://github.com/tansudasli/tensorflow-sandbox/wiki/standardization-vs-normalization)
+  - feature selection
+  - feature extraction (PCA, SVD)
+  - encoding (dummy categorical fields)
+  - discretization (binning continuous fields)
+- Sampling [train-test split](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
