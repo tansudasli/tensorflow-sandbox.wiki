@@ -39,11 +39,11 @@ general ML steps
 - discretization (binning continuous fields)
 ```
 - Sampling [train-test split](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
-> Model
-> ```
-> Regression     | supervised   | predict continuous features
-> Classification | supervised   | predict unlabeled data 
-> Clustering     | unsupervised | discover groups, density estimation (distribution of data), dimension reduction
-> ```
+- Model
+```
+- Regression     | supervised   | predict continuous features
+- Classification | supervised   | predict unlabeled data 
+- Clustering     | unsupervised | discover groups, density estimation (distribution of data), dimension reduction
+```
 
 
