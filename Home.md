@@ -1,4 +1,4 @@
-general ML steps
+general structure of an ML pipeline
 
 
 - Gathering data [sampling](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
