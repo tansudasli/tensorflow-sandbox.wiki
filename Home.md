@@ -18,8 +18,8 @@ general structure of an ML pipeline
 - discretization     | binning continuous fields
 ```
 - Train-Test split [sampling](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
-- Model 
-> fit -> predict -> hyper-tuning
+- Model (fit -> predict -> hyper-tune)
+
 ```
 - Regression         | supervised   | predict continuous features
 - Classification     | supervised   | predict categorized features 
@@ -29,7 +29,11 @@ general structure of an ML pipeline
 ```
 - Regression         | Cost function, R², cosine similarity
 - Classification     | Confusion matrix( accuracy, f1-score, ROC), cost of misclassification matrix, accuracy weight matrix
-- Clustering         | 
+- Clustering         | tendency, #k, quality (V-measure, silhouette-score)
 ```
+
+purpose is important for the evaluation of clustering. If it is
+- for another model, check the improvement
+- for itself, build ground truth labeling 
 
 
