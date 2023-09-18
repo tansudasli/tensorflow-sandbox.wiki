@@ -23,8 +23,8 @@ general ML steps
 - understanding data
 - outliers (IRQ, anomaly detection)
 - relations [statistical tests](https://github.com/tansudasli/tensorflow-sandbox/wiki/statistical-tests)
-
 ```
+
 - Preprocessing 
 ```
 - handling missing, wrong, null, duplicates
