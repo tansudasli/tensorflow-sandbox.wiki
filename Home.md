@@ -4,7 +4,7 @@ general structure of an ML pipeline
 - Gathering data [sampling](https://github.com/tansudasli/tensorflow-sandbox/wiki/sampling)
 - EDA is about [understanding the data](https://github.com/tansudasli/tensorflow-sandbox/wiki/understanding-the-data)
 ```
--                    | missing, wrong, null, duplicates
+- common             | missing, wrong, null, duplicates
 - outliers           | IQR, anomaly detection
 - relations          | statistical tests
 ```
