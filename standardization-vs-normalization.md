@@ -1,6 +1,5 @@
-Both are _feature scaling_ concepts.
+Both are _feature scaling_ and _preprocessing_ steps.
 
-- Both are _preprocessing_ steps
 - **standardization** does not change the distribution!
   - standard scaler (μ=0, σ=1), axis based
   - min max scaler (min=0, max=1), column based
