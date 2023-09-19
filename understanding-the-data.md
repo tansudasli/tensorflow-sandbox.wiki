@@ -1,7 +1,7 @@
 understanding the data is about
-> 1. null, missing, duplicates, wrong values, and types (numeric & categorical),
-> 2. outliers,
-> 3. relations,
+> 1. null, missing, duplicates, wrong values (-99,..) & types (numeric/categorical)
+> 2. outliers
+> 3. relations
 
 
 - relations [statistical tests](https://github.com/tansudasli/tensorflow-sandbox/wiki/statistical-tests)
