@@ -4,12 +4,7 @@ understanding the data is about
 > 3. relations
 
 
-- relations [statistical tests](https://github.com/tansudasli/tensorflow-sandbox/wiki/statistical-tests)
-```
-                        categorical         |  continuous
-         categorical    chi-square          |  T-test or ANOVA
-         continuous     logistic-regression |  correlation
-```
+- relations [statistical tests](https://github.com/tansudasli/tensorflow-sandbox/wiki/statistical-tests) -> chi-square, t-test, ANOVA, log. regression, correlation
 - bias vs variance -> in data (histogram, `skewness = Δ(median, mean)`)
 - outliers         -> `skewness = Δ(median, mean)`, histogram, IQR `percentiles ± 1.5 * [IQR=q3-q1]`, `(μ ± 3 * σ)` or anomaly detection, 
 - types            -> `df.info()`
