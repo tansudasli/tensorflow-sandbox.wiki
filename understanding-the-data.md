@@ -17,12 +17,13 @@ understanding the data is about
 
                       Inter quartile method => `percentiles ± 1.5 * [IQR=q3-q1]`,
                       anomaly detection
-- types            -> `df.info()`  critical for statistical tests!
-- null             -> `.isna().sum`
-- category         -> `.describe(include='all')`
+- types            -> `df.info()`
+- null             -> `df.isna().sum`
+- category         -> `df.describe(include='all')`
+- median           ->  median == 50% percentile 
 - wrong data       ->
-- imbalanced       -> df.y.value_counts() (only in classification problem)
-- statistics       -> .describe(include="all)
-- scatter matrix   -> pd.plotting.scatter_matrix(df)
-- heatmap          -> sns.heatmap(df.corr())
-- correlations     -> df.corr()
+- imbalanced       -> `df.fieldName.value_counts()`
+- statistics       -> `df.describe(include="all)`
+- scatter matrix   -> `pd.plotting.scatter_matrix(df)`
+- heat map         -> `sns.heatmap(df.corr())`
+- correlations     -> `df.corr()`
