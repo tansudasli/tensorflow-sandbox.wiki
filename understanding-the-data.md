@@ -11,12 +11,7 @@ understanding the data is about
          continuous     logistic-regression |  correlation
 ```
 - bias vs variance -> in data (histogram, `skewness = Δ(median, mean)`)
-- outliers         -> skewness = `Δ(median, mean)`
-                      `(μ ± 3 * σ)`, if normally distributed
-                      histogram
-
-                      Inter quartile method => `percentiles ± 1.5 * [IQR=q3-q1]`,
-                      anomaly detection
+- outliers         -> `skewness = Δ(median, mean)`, histogram, IQR `percentiles ± 1.5 * [IQR=q3-q1]`, `(μ ± 3 * σ)` or anomaly detection, 
 - types            -> `df.info()`
 - null             -> `df.isna().sum`
 - category         -> `df.describe(include='all')`
