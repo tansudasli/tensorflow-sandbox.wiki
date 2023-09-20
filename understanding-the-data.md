@@ -15,5 +15,5 @@ understanding the data is about
 - imbalanced       -> `df.field-name.value_counts()`
 - statistics       -> `df.describe(include="all)`
 - scatter matrix   -> `pd.plotting.scatter_matrix(df)`
-- heat map         -> `sns.heatmap(df.corr())`
-- correlations     -> `df.corr()`
+- correlations     -> `sns.heatmap(df.corr())`
+
