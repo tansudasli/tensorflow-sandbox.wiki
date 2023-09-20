@@ -11,7 +11,7 @@ understanding the data is about
 - null             -> `df.isna().sum`
 - category         -> `df.describe(include='all')`
 - median           ->  median == 50% percentile 
-- wrong data       -> `df.groupby(['field-name','...'])`
+- wrong data       -> `df.groupby(['field-name','...'].aggregationFunctions)`
 - imbalanced       -> `df.field-name.value_counts()`
 - statistics       -> `df.describe(include="all)`
 - scatter matrix   -> `pd.plotting.scatter_matrix(df)`
