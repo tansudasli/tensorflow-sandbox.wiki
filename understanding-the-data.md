@@ -18,4 +18,5 @@ understanding the data is about
 - statistics       -> `df.describe(include="all)`
 - scatter matrix   -> `pd.plotting.scatter_matrix(df)`
 - correlation      -> `sns.heatmap(df.corr())`
+- bird-eye look    -> `df.plot()`
 
