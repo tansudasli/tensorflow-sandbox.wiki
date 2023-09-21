@@ -8,7 +8,7 @@ understanding the data is about
 - [bias vs variance](https://github.com/tansudasli/tensorflow-sandbox/wiki/bias-vs-variance) -> in data (histogram, `skewness = Δ(median, mean)`)
 - outliers  
   - identify -> `skewness = Δ(median, mean)`, histogram, 
-  - handling -> IQR `percentiles ± 1.5 * [IQR=q3-q1]`, `(μ ± 3 * σ)` or anomaly detection, 
+  - handling -> IQR `percentiles ± 1.5 * [IQR=q3-q1]`, `(μ ± 3 * σ)` if normally distributed or anomaly detection, 
 - types            -> `df.info()`
 - null             -> `df.isna().sum`
 - category         -> `df.describe(include='all')`
