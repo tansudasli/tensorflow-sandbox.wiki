@@ -7,7 +7,7 @@ sampling is about
 handling cost is about
 
 - repeating experiment (which is costly) vs bootstrapping (resampling the samples, and get a distribution, then calculate some stats)
-- selecting a sampling strategy
+- selecting a sampling technique
 
 >note
 >- cross validation is kind of bootstrapping
