@@ -1,1 +1,1 @@
-- [Understanding data, outliers and associations](https://github.com/tansudasli/tensorflow-sandbox/wiki/understanding-the-data)
+- [Understanding the data, outliers and associations](https://github.com/tansudasli/tensorflow-sandbox/wiki/understanding-the-data)
