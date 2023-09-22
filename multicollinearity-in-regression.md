@@ -1,1 +1,1 @@
-multicollinearity is about some independent features act as together
+multicollinearity is about some independent features acting as together
