@@ -27,8 +27,10 @@ general structure of an ML pipeline
 ```
 - Evaluation metrics
 ```
-- Regression         | Cost function, R², cosine similarity
+- Regression         | Cost function, R² 
+                     | cosine similarity (distance b/w two vectors)
 - Classification     | Confusion matrix( accuracy, f1-score, ROC), cost of misclassification matrix, accuracy weight matrix
+                     | cross entropy (distance b/w two possibility distribution)
 - Clustering         | tendency, #k, quality (V-measure, silhouette-score)
 ```
 
