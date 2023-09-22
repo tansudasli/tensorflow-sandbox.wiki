@@ -32,8 +32,8 @@ general structure of an ML pipeline
 - Clustering         | tendency, #k, quality (V-measure, silhouette-score)
 ```
 
-purpose is important for the evaluation of clustering. If it is
-- for another model, check the improvement
-- for itself, build ground truth labeling 
+>purpose is important for the evaluation of clustering. If it is
+> - for another model, check the improvement
+> - for itself, build ground truth labeling 
 
 
