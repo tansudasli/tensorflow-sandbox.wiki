@@ -1,19 +1,16 @@
-sampling is about 
+## sampling is about 
 
 - understanding the population characteristic
 - controlling randomness, 
 - and thinking about bias, cost, time and representativeness
 
-handling cost is about
+### handling cost is about
 
 - repeating experiment (which is costly) vs bootstrapping (resampling the samples, and get a distribution, then calculate some stats)
 - selecting a sampling technique
 
->note
->- cross validation is kind of bootstrapping
 
-
-dividing to N-1 instead N? 
+### dividing to N-1 instead N? 
  - sample ν is always smaller than the population ν. So to compensate the gap, divide N-1
 
 ```
@@ -31,3 +28,7 @@ sampling techniques
    clustering  | then, random picks | grouping and selecting only from some clusters !
    strata      | then, random picks | grouping and selecting from all stratum !
 ```
+
+>note
+>- cross validation is a kind of bootstrapping
+>- ensemble a model is also a kind of cross validation
