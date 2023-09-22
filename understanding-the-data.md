@@ -19,4 +19,6 @@ understanding the data is about
 - scatter matrix   -> `pd.plotting.scatter_matrix(df)`
 - correlation      -> `sns.heatmap(df.corr())`
 - bird-eye look    -> `df.plot()`
+- plotting         -> `fig, ax = plt.subplots(nrows=, ncols=, figsize=(,))`
+
 
