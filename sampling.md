@@ -2,7 +2,8 @@
 
 - understanding the population characteristic
 - controlling randomness, 
-- and thinking about bias, cost, time and representativeness
+
+Some of other key points are _bias, cost, time_ and _representativeness_
 
 ### handling cost is about
 
