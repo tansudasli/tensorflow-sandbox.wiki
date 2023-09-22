@@ -17,7 +17,12 @@ So, with test data, there is no fitting at transformer step! no new calculation!
   train                  |     fit (calculates params)     |    fit (trains the model)
                                transform 
   test (predict phase)   |     transform                   |    predict
-  
 ```
 
 go w/ pipelines !
+```
+p.fit(X_train, y_train)
+p.predict(X_test)
+p.score(X_test, y_test)
+```
+
