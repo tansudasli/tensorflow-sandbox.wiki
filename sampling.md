@@ -13,7 +13,7 @@ dividing to N-1 instead N?
  sampling in two main areas  
  
  population    | data gathering
- ML            | train-test split
+ model         | train-test split
 ```
 
 ```
