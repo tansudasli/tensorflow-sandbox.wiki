@@ -3,7 +3,7 @@ for **model variance**, if a model has high variance, that means prediction some
 ```
 we need some bias, and also some variance!
 
-                                    R² > 0.77           R² > 90
+                                    R² > 0.60           R² > 0.90
                                   multicollinearity    too good to be true
                                          |               |
       underfitting  ------------------------------------------- overfitting
