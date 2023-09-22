@@ -7,7 +7,7 @@ we need some bias, and also some variance!
                                   multicollinearity    too good to be true
                                          |               |
       underfitting  ------------------------------------------- overfitting
-      model has high bias                  x                   model has high variance
+      model has high bias                  x                    model has high variance
                              be somewhere here! 
 ```
 
