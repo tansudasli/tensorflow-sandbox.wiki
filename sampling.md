@@ -1,9 +1,16 @@
-sampling is about: 
+sampling is about 
 
-  - understanding the population characteristic
-  - controlling randomness, bias, cost, time and representativeness
-  - repeating experiment (which is costly) vs bootstrapping (resampling the samples, and get a distribution, then calculate some stats)
-  - cross validation is kind of bootstrapping
+- understanding the population characteristic
+- controlling randomness, 
+- and thinking about bias, cost, time and representativeness
+
+handling cost is about
+
+- repeating experiment (which is costly) vs bootstrapping (resampling the samples, and get a distribution, then calculate some stats)
+- selecting a sampling strategy
+
+>note
+>- cross validation is kind of bootstrapping
 
 
 dividing to N-1 instead N? 
