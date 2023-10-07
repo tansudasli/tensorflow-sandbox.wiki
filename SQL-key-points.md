@@ -47,3 +47,10 @@ create table table_name
 * BLOB vs TEXT
 > blob is binary string, <br>
 > text is non-binary string
+
+* HAVING vs WHERE
+
+* Cloning a table 
+> `CREATE TABLE xxx AS SELECT * from T` to clone w/ data<br>
+> `CREATE TABLE xxx LIKE T` to clone w/o data<br> 
+> there is no _CLONE TABLE_ clause !
