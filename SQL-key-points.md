@@ -20,3 +20,7 @@ Select SUBSTR(name, 1, 3) AS nam
 > function takes param, do calculations and returns a single value. apply to columns! <br>
 > procedures, manipulates data, no param, no return.
 
+* DELETE vs DROP
+> DELETE is for record level! <br>
+> DROP DATABASE/TABLE/TEMPRORARY TABLE/TRIGGER ... for the _deletion of_ all kind of db objects
+
