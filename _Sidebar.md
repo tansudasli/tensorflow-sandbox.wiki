@@ -1,1 +1,2 @@
 - [Understanding the data, outliers and associations](https://github.com/tansudasli/tensorflow-sandbox/wiki/understanding-the-data)
+- [SQL key points](./SQL-key-points)
