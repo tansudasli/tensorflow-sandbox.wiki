@@ -7,5 +7,6 @@ Select SUBSTR(name, 1, 3) AS nam
  where name REGEXP '^to'
 ```
 
-* REGEXP, LIKE, =/<>/!= , and IS NULL, BETWEEN/ NOT BETWEEN, IN/NOT IN
+* NOT vs != or Checking emptiness
+> REGEXP, LIKE, =/<>/!= , and IS NULL, BETWEEN/ NOT BETWEEN, IN/NOT IN <br>
 > `Where NOT name = "xyz"` or `Where name != "xyz"` are the same
