@@ -16,6 +16,18 @@ Select SUBSTR(name, 1, 3) AS nam
 > Common usage is inner sql, and used after FROM/IN ! <br>
 > Usage in SELECT clause must return one value, and retrieves a calculation with aggregate functions. So you avoid aggregation in main query also !
 
+* Subquery optimization
+> runs first <br>
+> use `WITH` clause to run one time, If you have many and same subqueries ! 
+```
+with 
+ exp1 AS (SELECT ....),
+ exp2 AS (SELECT ...)
+SELECT *
+  FROM exp1
+
+```
+
 * stored function vs procedure
 > function takes param, do calculations and returns a single value. apply to columns! <br>
 > procedures, manipulates data, no param, no return.
@@ -32,3 +44,6 @@ create table table_name
   column_name ENUM('', '', '')
 )
 ```
+* BLOB vs TEXT
+> blob is binary string, <br>
+> text is non-binary string
