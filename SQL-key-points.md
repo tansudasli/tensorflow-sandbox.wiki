@@ -15,3 +15,8 @@ Select SUBSTR(name, 1, 3) AS nam
 * Subquery in SELECT clause vs in WHERE clause
 > Common usage is inner sql, and used after FROM/IN ! <br>
 > Usage in SELECT clause must return one value, and retrieves a calculation with aggregate functions. So you avoid aggregation in main query also !
+
+* stored function vs procedure
+> function takes param, do calculations and returns a single value. apply to columns! <br>
+> procedures, manipulates data, no param, no return.
+
