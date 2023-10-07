@@ -11,3 +11,7 @@ Select SUBSTR(name, 1, 3) AS nam
 * NOT vs != or Checking emptiness
 > REGEXP, LIKE, =/<>/!= , and IS NULL, BETWEEN/ NOT BETWEEN, IN/NOT IN <br>
 > `Where NOT name = "xyz"` or `Where name != "xyz"` are the same
+
+* Subquery in SELECT clause vs in WHERE clause
+> Common usage is inner sql, and used after FROM?IN!
+> Usage in SELECT clause must return one value, and retrieves a calculation with aggregate functions !
