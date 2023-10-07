@@ -21,6 +21,6 @@ Select SUBSTR(name, 1, 3) AS nam
 > procedures, manipulates data, no param, no return.
 
 * DELETE vs DROP
-> DELETE is for record level! <br>
+> DELETE is record level! <br>
 > DROP DATABASE/TABLE/TEMPRORARY TABLE/TRIGGER ... for the _deletion of_ all kind of db objects
 
