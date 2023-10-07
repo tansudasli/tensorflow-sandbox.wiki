@@ -24,13 +24,11 @@ Select SUBSTR(name, 1, 3) AS nam
 > DELETE is record level! <br>
 > DROP DATABASE/TABLE/TEMPRORARY TABLE/TRIGGER ... for the _deletion of_ all kind of db objects
 
-* GROUP BY _modifiers_
-> `WITH ROLLUP` to add **sub-aggregations** rows ! i.e sub totals by `group by year, country, sum(price)` <br>
-> `GROUPING(column1, column2, ...)` returns 1 if it is sub-aggregated added row !
-
-* SHOW vs DESCRIBE
-> `SHOW TABLES/DATABASES` ... always plural ! <br>
-> `DESCRIBE TABLE ..` to see the structure of a table
-
-
-
+* table creation
+```
+create table table_name 
+( 
+  column_name TYPE,
+  column_name ENUM('', '', '')
+)
+```
