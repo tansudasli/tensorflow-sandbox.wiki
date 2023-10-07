@@ -1,6 +1,6 @@
 * REGEXP vs SUBSTR 
-> REGEXP is a where clause (filter operators), not a SELECT clause. So, You can not parse a string <br>
-> Use SUBSTR in SELECT clause to parse a string as in programming languages.
+> REGEXP is a where clause (filter operators), not a SELECT clause. So, You can not parse a string, as in programming languages. <br>
+> Use SUBSTR in SELECT clause to parse a string 
 
 ```
 Select SUBSTR(name, 1, 3) AS nam
