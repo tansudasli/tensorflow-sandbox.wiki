@@ -53,4 +53,6 @@ create table table_name
 * Cloning a table 
 > `CREATE TABLE xxx AS SELECT * from T` to clone w/ data<br>
 > `CREATE TABLE xxx LIKE T` to clone w/o data<br> 
+> `SHOW CREATE TABLE T` to get sql DDL for the source table <br>
+> `CREATE TABLE xxx LIKE T` then `INSERT INTO xxx SELECT * FROM T` to clone then insert the data <br>
 > there is no _CLONE TABLE_ clause !
