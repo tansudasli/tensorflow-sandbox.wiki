@@ -52,18 +52,18 @@ create table table_name
 > todo: !!!!!
 
 * Cloning a table 
-> `CREATE TABLE xxx AS SELECT * from T` to clone w/ data<br>
-> `CREATE TABLE xxx LIKE T` to clone w/o data<br> 
+> `CREATE TABLE xxx AS SELECT * from T` to clone w/ data <br>
+> `CREATE TABLE xxx LIKE T` to clone w/o data <br> 
 > `SHOW CREATE TABLE T` to get sql DDL for the source table <br>
 > `CREATE TABLE xxx LIKE T` then `INSERT INTO xxx SELECT * FROM T` to clone then insert the data <br>
 > there is no _CLONE TABLE_ clause !
 
 * STRING TYPES
-> CHAR is fixed + adds empty string where needed vs VARCHAR is variable
+> CHAR is fixed + adds empty string where needed vs VARCHAR is variable <br>
 > CHAR, VARCHAR, TEXT, BLOB are all string type
 
 * Aggregations
-> max, sum are aggregations
-> window functions van be used OVER clause as aggregation
+> max, sum are aggregations <br>
+> window functions van be used OVER clause as aggregation <br>
 > `GROUP BY column_name WITH ROOLUP` to add additional aggregation lines !
 
