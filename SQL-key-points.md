@@ -9,7 +9,7 @@ Select SUBSTR(name, 1, 3) AS nam
 ```
 
 * NOT vs != or Checking emptiness
-> REGEXP, LIKE, =/<>/!= , and IS NULL, BETWEEN/ NOT BETWEEN, IN/NOT IN <br>
+> Filtering w/ `REGEXP`, `LIKE`, `=/<>/!=`, `IS NULL`, `BETWEEN/ NOT BETWEEN`, `IN/NOT IN` <br>
 > `Where NOT name = "xyz"` or `Where name != "xyz"` are the same
 
 * Subquery in `SELECT` clause vs in `WHERE` clause
