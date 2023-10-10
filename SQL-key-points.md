@@ -80,7 +80,9 @@ SELECT year, country, product, SUM(profit) AS profit
 > `CASE` , `IF` can be used in SELECT clause to encode (i.e. Male <-> M)
 
 * Administration concepts
-> to recover root password use `service mysqld --skip-grant-tables start` 
+> to start/stop/restart mysql `service mysql start|stop|restart` <br>
+> to recover root password use `service mysql --skip-grant-tables start`  or `systemctl start mysql --skip-grant-tables start`<br>
+
 
 
 
