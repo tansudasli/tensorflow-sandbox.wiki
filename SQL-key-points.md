@@ -67,3 +67,8 @@ create table table_name
 > window functions van be used OVER clause as aggregation <br>
 > `GROUP BY column_name WITH ROOLUP` to add additional aggregation lines !
 
+* Encoding
+> `CASE` , `IF` can be used in SELECT clause to encode (i.e. Male <-> M)
+
+
+
