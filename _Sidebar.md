@@ -1,2 +1,2 @@
-- [Understanding the data, outliers and associations](./understanding-the-data)
 - [SQL key points](./SQL-key-points)
+- [Understanding the data, outliers and associations](./understanding-the-data)
