@@ -79,9 +79,12 @@ SELECT year, country, product, SUM(profit) AS profit
 * Encoding
 > `CASE` , `IF` can be used in SELECT clause to encode (i.e. Male <-> M)
 
-* Administration concepts
+* Some of Administration concepts
 > to start/stop/restart mysql `service mysql start|stop|restart` <br>
-> to recover root password use `service mysql --skip-grant-tables start`  or `systemctl start mysql --skip-grant-tables start`<br>
+> to recover root password use `service mysql --skip-grant-tables start` <br>
+> `mysql_upgrade` is deprecated in mysql8. generally gets a snapshot, and after upgrade checks incompatibilities, attempts repair if necessary, do some changes of new capabilities. <br>
+> 3 type of files available. .conf, binary files and data/index files <br>
+> If disk size is about to full, then `use LVM in linux to increase ` or `zfs pool management`,  or move data & index files to a new drive and create a symbol link (not a best practice) <br>
 
 
 
