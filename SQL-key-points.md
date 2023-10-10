@@ -12,7 +12,7 @@ Select SUBSTR(name, 1, 3) AS nam
 > REGEXP, LIKE, =/<>/!= , and IS NULL, BETWEEN/ NOT BETWEEN, IN/NOT IN <br>
 > `Where NOT name = "xyz"` or `Where name != "xyz"` are the same
 
-* Subquery in SELECT clause vs in WHERE clause
+* Subquery in `SELECT` clause vs in `WHERE` clause
 > Common usage is inner sql, and used after FROM/IN ! <br>
 > Usage in SELECT clause must return one value, and retrieves a calculation with aggregate functions. So you avoid aggregation in main query also !
 
@@ -49,6 +49,7 @@ create table table_name
 > text is non-binary string
 
 * HAVING vs WHERE
+> todo: !!!!!
 
 * Cloning a table 
 > `CREATE TABLE xxx AS SELECT * from T` to clone w/ data<br>
@@ -60,3 +61,9 @@ create table table_name
 * STRING TYPES
 > CHAR is fixed + adds empty string where needed vs VARCHAR is variable
 > CHAR, VARCHAR, TEXT, BLOB are all string type
+
+* Aggregations
+> max, sum are aggregations
+> window functions van be used OVER clause as aggregation
+> `GROUP BY column_name WITH ROOLUP` to add additional aggregation lines !
+
