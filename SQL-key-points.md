@@ -65,8 +65,15 @@ create table table_name
 * Aggregations
 > `max`, `sum`, `avg` are some of aggregations <br>
 > window functions can be used with `OVER` clause as aggregation <br>
-> `GROUP BY column_name WITH ROOLUP` to add _extra aggregation lines_ !
-> Use `grouping(column_name)` to make meaningful texts in `SELECT` clause
+> `GROUP BY column_name WITH ROOLUP` to add _extra aggregation lines_ ! <br>
+> Use `grouping(column_name)` in `SELECT` clause to generate meaningful texts <br>
+> Use `grouping(column_name)` in `HAVING` clause to filter only added extra lines !
+```
+SELECT year, country, product, SUM(profit) AS profit
+       FROM sales
+       GROUP BY year, country, product WITH ROLLUP
+       HAVING GROUPING(year, country, product) <> 0;
+```
 
 * Encoding
 > `CASE` , `IF` can be used in SELECT clause to encode (i.e. Male <-> M)
