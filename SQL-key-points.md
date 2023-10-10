@@ -29,8 +29,9 @@ SELECT *
 ```
 
 * stored function vs procedure
-> function takes param, do calculations and returns a single value. apply to columns! <br>
-> procedures, manipulates data, no param, no return.
+> stored function takes param, do calculations and returns a single value. apply to columns! <br>
+> stored procedures manipulates data, no param, no return. <br>
+> stored procedures are secure, you can limit to access underlying tables, but bad practice (increases db dependency, expensive calculation on db side etc...) !
 
 * DELETE vs DROP
 > DELETE is record level! <br>
