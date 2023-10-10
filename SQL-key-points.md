@@ -56,3 +56,7 @@ create table table_name
 > `SHOW CREATE TABLE T` to get sql DDL for the source table <br>
 > `CREATE TABLE xxx LIKE T` then `INSERT INTO xxx SELECT * FROM T` to clone then insert the data <br>
 > there is no _CLONE TABLE_ clause !
+
+* STRING TYPES
+> CHAR is fixed + adds empty string where needed vs VARCHAR is variable
+> CHAR, VARCHAR, TEXT, BLOB are all string type
