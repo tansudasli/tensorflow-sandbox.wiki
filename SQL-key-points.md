@@ -86,7 +86,7 @@ SELECT year, country, product, SUM(profit) AS profit
 > - `SERIALIZABLE`, other sessions wait the commit, no read old data !
 
 * Locks
-> - table, 
+> - table lock, 
 > - Intention locks (Shared or eXclusive): someone is going to lock a row ! (more granular locking)
 > - record lock, 
 > - dead lock: same session tries to set lock at the same row ! both roll-backs.
