@@ -80,10 +80,16 @@ SELECT year, country, product, SUM(profit) AS profit
 > `CASE` , `IF` can be used in SELECT clause to encode (i.e. Male <-> M)
 
 * Isolation Levels (multiple sessions accessing data)
-> - READ-COMMITTED, other sessions only _read committed_ data (or old data) !
-> - READ_UNCOMMITTED
-> - REPEATABLE-READ
-> - SERIALIZABLE, other sessions wait the commit, no read old data !
+> - `READ-COMMITTED`, other sessions only _read committed_ data (or old data) !
+> - `READ_UNCOMMITTED`,
+> - `REPEATABLE-READ`,
+> - `SERIALIZABLE`, other sessions wait the commit, no read old data !
+
+* Locks
+> - table, 
+> - Intention locks (Shared or eXclusive): someone is going to lock a row ! (more granular locking)
+> - record lock, 
+> - dead lock: same session tries to set lock at the same row ! both roll-backs.
 
 * Some of Administration concepts
 > - to start/stop/restart mysql `service mysql start|stop|restart` 
