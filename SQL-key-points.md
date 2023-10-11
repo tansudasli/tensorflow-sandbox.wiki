@@ -79,6 +79,12 @@ SELECT year, country, product, SUM(profit) AS profit
 * Encoding
 > `CASE` , `IF` can be used in SELECT clause to encode (i.e. Male <-> M)
 
+* Isolation Levels (multiple sessions accessing data)
+> - READ-COMMITTED, other sessions only _read committed_ data (or old data) !
+> - READ_UNCOMMITTED
+> - REPEATABLE-READ
+> - SERIALIZABLE, other sessions wait the commit, no read old data !
+
 * Some of Administration concepts
 > - to start/stop/restart mysql `service mysql start|stop|restart` 
 > - to recover root password use `service mysql --skip-grant-tables start`
