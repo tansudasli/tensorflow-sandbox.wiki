@@ -85,7 +85,7 @@ SELECT year, country, product, SUM(profit) AS profit
 > `mysql_upgrade` is deprecated in mysql8. generally gets a snapshot, and after upgrade checks incompatibilities, attempts repair if necessary, do some changes of new capabilities. <br>
 > 3 type of files available. configuration `.conf`, binary files, and data files (innodb vs myisam) `.ibd` or `.myd -data and .frm -schema`  <br>
 > If disk size is about to full, then `use LVM in linux to increase ` or `zfs pool management`,  or move data & index files to a new drive and create a symbol link (not a best practice) <br>
-> backups are physical (moving conf and data files), logical (mysqldumps) ,and replication 
+> backups are physical (moving conf and data files), logical (getting sql statements w/ `mysqldump/mysqlpump`), and replication 
 
 
 
