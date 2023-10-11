@@ -89,6 +89,7 @@ SELECT year, country, product, SUM(profit) AS profit
 > - table lock, 
 > - Intention locks (Shared or eXclusive): someone is going to lock a row ! (more granular locking)
 > - record lock, 
+> - page lock: not supported in mysql
 > - dead lock: same session tries to set lock at the same row ! both roll-backs.
 
 * Some of Administration concepts
