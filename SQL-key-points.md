@@ -92,6 +92,10 @@ SELECT year, country, product, SUM(profit) AS profit
 > - page lock: not supported in mysql
 > - dead lock: same session tries to set lock at the same row ! both roll-backs.
 
+* Indexes
+> - Clustered: B-Tree index + all rows stored together (one data structure), no pointer (refers to actual rows), based on PK, unique and non-null columns
+> - Primary Key index: unique, 
+
 * Some of Administration concepts
 > - to start/stop/restart mysql `service mysql start|stop|restart` 
 > - to recover root password use `service mysql --skip-grant-tables start`
