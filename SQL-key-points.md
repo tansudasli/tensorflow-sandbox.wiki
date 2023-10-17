@@ -96,7 +96,7 @@ SELECT year, country, product, SUM(profit) AS profit
 > - Primary Key index (clustered): unique, PK + clustered created default!<br>
 > B-Tree index + all rows stored together (one data structure), no pointer at leaf nodes (refers to actual rows), based on PK, unique and non-null columns, sorted
 > - Full-text index: searching text in a string column (TEXT, VARCHAR, CHAR)
-> - Spatial index: GEOSpatial data types, R-Tree (point, multipoint, line types...)
+> - Spatial index: GEOSpatial data types, R-Tree (GEOMETRY, POINT, LINESTRING, POLYGON w/ MULTIxxxx types...)
 > - Indexes increase perf. for SELECT statements, but an negative impact on UPDATE, DELETE statements, and storage.
 > - composite indexes contains more than 1-non-null column
 
