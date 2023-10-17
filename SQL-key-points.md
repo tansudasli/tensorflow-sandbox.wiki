@@ -93,8 +93,12 @@ SELECT year, country, product, SUM(profit) AS profit
 > - dead lock: same session tries to set lock at the same row ! both roll-backs.
 
 * Indexes
-> - Clustered: B-Tree index + all rows stored together (one data structure), no pointer (refers to actual rows), based on PK, unique and non-null columns
-> - Primary Key index: unique, 
+> - Primary Key index (clustered): unique, PK + clustered created default!<br>
+> B-Tree index + all rows stored together (one data structure), no pointer at leaf nodes (refers to actual rows), based on PK, unique and non-null columns, sorted
+> - Full-text index: searching text in a string column (TEXT, VARCHAR, CHAR)
+> - Spatial index: GEOSpatial data types, R-Tree (point, multipoint, line types...)
+> - Indexes increase perf. for SELECT statements, but an negative impact on UPDATE, DELETE statements, and storage.
+> - composite indexes contains more than 1-non-null column
 
 * Some of Administration concepts
 > - to start/stop/restart mysql `service mysql start|stop|restart` 
