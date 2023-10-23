@@ -67,14 +67,21 @@ create table table_name
 > - scalar func.: takes 1 or 2 arg. and returns 1 output
 > - aggregation func.: takes a column (many rows) as arg. and returns 1 output <br>
 > can be used in SELECT or HAVING clause!
-> - window func. = analytical func. and can also be used w/ aggregate functions w/ `OVER` clause <br>
+> - window functions as analytical func. (DENSE_RANK, RANK, NTILE, ROW_NUMBER etc...) or can also be used w/ aggregate functions w/ `OVER` clause <br>
 > can be used in SELECT clause! <br>
-> requires optional `PARTITION` and mandatory `ORDER` clause (orders partitioned rows, not the **result**!) <br>
-> `ORDER BY` can be used to order the results
+> requires optional `PARTITION` and mandatory `ORDER BY` clause (orders partitioned rows, not the **result**!) <br>
+> `ORDER BY` can be used to order the results <br>
+> windowing aggregate functions does not support `ORDER BY` clause in windowing! (only OVER and PARTITION) <br>
+```
+employees ranked in a department based on salary
+SELECT empno, deptno, salary,
+       DENSE_RANK() OVER (PARTITION BY deptno ORDER BY salary DESC) AS rank
+FROM   employees;
+```
 
 * Aggregations
 > - `max`, `sum`, `avg` are some of aggregations
-> - window functions can be used with `OVER` clause as aggregation
+> - window functions can be used with `OVER` clause in aggregation
 > - `GROUP BY column_name WITH ROOLUP` to add _extra aggregation lines_ ! <br>
 > Use `grouping(column_name)` in `SELECT` clause to generate meaningful texts <br>
 > Use `grouping(column_name)` in `HAVING` clause to filter only added extra lines !
