@@ -63,10 +63,16 @@ create table table_name
 > CHAR is fixed + adds empty string where needed vs VARCHAR is variable <br>
 > CHAR, VARCHAR, TEXT, BLOB are all string type
 
+* SQL Functions
+> - scalar func.: takes 1 or 2 arg. and returns 1 output
+> - aggregation func.: takes a column (many rows) as arg. and returns 1 output <br>
+> can be used in SELECT or HAVING clause!
+> - window func. = analytical func. and can also be used w/ aggregate functions w/ `OVER` clause <br>
+> can be used in SELECT clause!
+
 * Aggregations
-> - `max`, `sum`, `avg` are some of aggregations <br>
-> - window functions can be used with `OVER` clause as aggregation <br>
-> analytical functions are window fuctions, and used in SELECT clause! <br>
+> - `max`, `sum`, `avg` are some of aggregations
+> - window functions can be used with `OVER` clause as aggregation
 > - `GROUP BY column_name WITH ROOLUP` to add _extra aggregation lines_ ! <br>
 > Use `grouping(column_name)` in `SELECT` clause to generate meaningful texts <br>
 > Use `grouping(column_name)` in `HAVING` clause to filter only added extra lines !
