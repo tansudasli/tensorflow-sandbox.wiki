@@ -78,6 +78,16 @@ SELECT empno, deptno, salary,
        DENSE_RANK() OVER (PARTITION BY deptno ORDER BY salary DESC) AS rank
 FROM   employees;
 ```
+```
+simple way w/ WINDOW clause
+SELECT
+  val,
+  ROW_NUMBER() OVER w AS 'row_number',
+  RANK()       OVER w AS 'rank',
+  DENSE_RANK() OVER w AS 'dense_rank'
+FROM numbers
+WINDOW w AS (ORDER BY val);
+```
 
 * Aggregations
 > - `max`, `sum`, `avg` are some of aggregations
