@@ -68,7 +68,9 @@ create table table_name
 > - aggregation func.: takes a column (many rows) as arg. and returns 1 output <br>
 > can be used in SELECT or HAVING clause!
 > - window func. = analytical func. and can also be used w/ aggregate functions w/ `OVER` clause <br>
-> can be used in SELECT clause!
+> can be used in SELECT clause! <br>
+> requires optional `PARTITION` and mandatory `ORDER` clause (orders partitioned rows, not the **result**!) <br>
+> `ORDER BY` can be used to order the results
 
 * Aggregations
 > - `max`, `sum`, `avg` are some of aggregations
