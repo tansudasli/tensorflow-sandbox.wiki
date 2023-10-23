@@ -101,6 +101,12 @@ SELECT year, country, product, SUM(profit) AS profit
 > - Indexes increase perf. for SELECT statements, but an negative impact on UPDATE, DELETE statements, and storage.
 > - composite indexes contains more than 1-non-null column
 
+* Relations
+> - it is about the primary key (PK) and foreign keys (FK)
+> - one-to-one,
+> - one-to-many,
+> - many-to-many: products, order (header), order_details (order has many same product, product can be in many different orders)
+
 * Some of Administration concepts
 > - to start/stop/restart mysql `service mysql start|stop|restart` 
 > - to recover root password use `service mysql --skip-grant-tables start`
